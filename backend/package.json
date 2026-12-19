@@ -1,0 +1,16 @@
+{
+  "name": "tubelens-backend",
+  "version": "1.0.0",
+  "description": "Express API gateway and persistence layer for TubeLens",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
